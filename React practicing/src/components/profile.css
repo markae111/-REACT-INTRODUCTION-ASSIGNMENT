@@ -1,0 +1,9 @@
+.profileComp {
+  background-color: coral;
+  color: white;
+  font: bolder;
+  font-size: large;
+  margin-top: 2rem;
+  border-radius: .3rem;
+  padding: 1rem;
+}

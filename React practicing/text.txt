@@ -1,0 +1,23 @@
+1- An function is a shorter  syntax or way of writing a function expression. It usually contains codes that are reusable.
+const profile = ()=>{
+    console.log('Hello, my name is Marvellous!!')
+}
+console.log(profile());
+
+2- Destructuring is a more modern way of getting and using the values from an array or an object.
+const student = {
+    name: 'Marvellous',
+    dept: 'computer science'
+}
+const {name, dept } = student
+console.log(name, dept)
+
+3- A spread operator can be used to get the properties of an array or an object and reuse it or add more values to it.
+
+4- let score = 70;
+let remark = (score >= 70) ? "You got an A" : "You did not an A";
+console.log(remark);
+
+5- the .map method loops through the names array and dynamically add each of the name in the arrays to the arrow function contained in it. Then a new array called greetings is formed which will be of the form:
+
+const greetings = ['Hello Alice', 'Hello Bob']
